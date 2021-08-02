@@ -1,4 +1,4 @@
-JagTag Default functions explained, thanks to [Duncan](https://github.com/duncte123) and me
+JagTag Default functions explained, thanks to [Duncan](https://github.com/duncte123)
 
 # Methods
 * [Functional Methods](#functional)
